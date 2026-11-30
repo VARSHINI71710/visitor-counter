@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+out/
+
+buffalo_s/
+data/*.mp4
